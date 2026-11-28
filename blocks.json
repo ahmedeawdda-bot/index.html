@@ -1,0 +1,13 @@
+{
+  "blocks": [
+    {
+      "id": "block-1",
+      "x": 0,
+      "y": 0,
+      "title": "مربع البداية",
+      "owner": "الدكتور أشرف فتحي",
+      "image": "https://via.placeholder.com/300x300.png?text=Pixel+100K",
+      "message": "بداية المشوار — 10 جنيه للمربع"
+    }
+  ]
+}
